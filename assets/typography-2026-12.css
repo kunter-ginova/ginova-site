@@ -1,0 +1,31 @@
+/* GiNOVA typography, December 2026: one voice across the home and company pages.
+   Newsreader (already served) for display, Inter for reading. Light weights, sentence case, quiet tracking. */
+:root{--gn-display:'Newsreader',Georgia,'Times New Roman',serif;--gn-text:Inter,system-ui,sans-serif}
+/* three fields on the home */
+.portal-stage .gate-title{font-family:var(--gn-display)!important;font-weight:300!important;text-transform:none!important;font-size:clamp(40px,4.4vw,64px)!important;line-height:1.04!important;letter-spacing:-.018em!important}
+.portal-stage .gate-title .gn-tm-text,.portal-stage .gate-title *{font-family:inherit!important;font-weight:inherit!important}
+.portal-stage .gate-description{font-family:var(--gn-text)!important;font-weight:400!important;font-size:16.5px!important;line-height:1.62!important;letter-spacing:.002em!important;max-width:34ch;opacity:.92}
+.portal-stage .gate-top,.portal-stage .select-label{font-family:var(--gn-text)!important;font-weight:500!important;letter-spacing:.2em!important;text-transform:uppercase;font-size:10.5px!important;opacity:.78}
+.portal-stage .enter-name{font-family:var(--gn-text)!important;font-weight:500!important;letter-spacing:.06em!important;font-size:13px!important;text-transform:uppercase}
+/* the line under the motto */
+#gn-company-overview summary,#gn-company-overview summary span{font-family:var(--gn-display)!important;font-weight:400!important;font-size:clamp(18px,1.55vw,22px)!important;line-height:1.45!important;letter-spacing:0!important;font-style:normal}
+/* footer promise */
+.gw-brand p,.gw-brand p *{font-family:var(--gn-display)!important}
+.gw-brand p{font-weight:300!important}.gw-brand p b{font-weight:500!important}
+/* motto beside the logo */
+.brand-line{font-family:var(--gn-display)!important;font-style:italic;font-weight:400!important;letter-spacing:.01em}
+#gn-company-overview summary,#gn-company-overview summary span{hyphens:none!important;-webkit-hyphens:none!important;text-wrap:balance}
+.portal-stage .gate-description,.portal-stage .gate-title{hyphens:none!important;text-wrap:pretty}
+
+/* company pages: paragraphs, no headings */
+.co-prose{max-width:46rem;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(20px,4vw,40px)}
+.co-prose p{font-family:Inter,system-ui,sans-serif;font-size:clamp(18px,1.5vw,21px);line-height:1.75;font-weight:400;margin:0 0 1.35em;hyphens:none;text-wrap:pretty}
+.co-prose p.co-more a{font-family:Newsreader,Georgia,serif;font-size:1.15em;border-bottom:1px solid currentColor;text-decoration:none}
+
+/* the door: one action above the fold */
+.gn-door{margin:0;padding:14px clamp(16px,4vw,40px);background:#0c1a2b;color:#f3efe6;font-family:Newsreader,Georgia,serif;font-size:clamp(18px,1.5vw,21px);line-height:1.4}
+.gn-door a{color:#f2c27b;font-family:Inter,system-ui,sans-serif;font-size:.74em;font-weight:500;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;margin-left:.8em;white-space:nowrap}
+.gn-door .gn-door-tr{display:none}
+html[lang="tr"] .gn-door .gn-door-en{display:none}
+html[lang="tr"] .gn-door .gn-door-tr{display:inline}
+.gn-door a{display:inline-block;padding:10px 2px;min-height:44px;line-height:24px}
