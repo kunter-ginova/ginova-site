@@ -1,0 +1,27 @@
+/* 05.12 Kunter Bey: footer'da Fields ve Company başlıklarının altında kendi sütunlarını kaplayan çizgi. Kapı cümlesi footer'dan kaldırıldı. */
+.gn-world nav h2{justify-self:stretch;padding-bottom:6px;margin-bottom:6px;border-bottom:1px solid rgba(143,163,182,.35)}
+.gn-combine{margin:.6em 0 0}
+.gn-combine .gn-combine-tr{display:none}
+html[lang="tr"] .gn-combine .gn-combine-en{display:none}
+html[lang="tr"] .gn-combine .gn-combine-tr{display:inline}
+html:not([lang="en"]):not([lang="tr"]):not([lang^="en-"]) .gn-combine{display:none}
+/* 05.12 Kunter Bey: açılır şeridin motto satırı ("Start with one decision") sanatsal tipografi, uygun boşluk. */
+#gn-company-overview>summary{padding:22px 5% 22px;gap:28px;background:linear-gradient(90deg,#f6f2ea 0%,#fbf9f5 55%,#f6f2ea 100%);border-bottom:1px solid rgba(184,134,59,.28)}
+#gn-company-overview>summary>span{display:flex;align-items:center;gap:18px;font-family:Newsreader,Georgia,serif!important;font-style:italic;font-weight:300!important;font-size:clamp(23px,2.05vw,31px)!important;line-height:1.15;letter-spacing:.006em;color:#0b1f3b}
+#gn-company-overview>summary>span::before{content:"";flex:none;width:clamp(28px,3vw,48px);height:1px;background:#b8863b}
+#gn-company-overview>summary::after{flex:none;display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(184,134,59,.55);border-radius:50%;color:#8a5a1c;font:300 20px/1 Inter,system-ui,sans-serif;transition:transform .25s ease,background-color .25s ease}
+#gn-company-overview>summary:hover::after{background:rgba(184,134,59,.1)}
+#gn-company-overview[open]>summary::after{content:'−'}
+@media(max-width:640px){#gn-company-overview>summary{padding:18px 20px}#gn-company-overview>summary>span{gap:12px;font-size:22px!important}#gn-company-overview>summary::after{width:30px;height:30px;font-size:18px}}
+/* 05.12 Kunter Bey: footer'da Fields/Company grubunun 1.5em altında alıntı motto, bağlantısız. */
+.gw-links{grid-column:span 2;display:grid;grid-template-columns:auto minmax(250px,auto);column-gap:clamp(22px,3.2vw,52px);row-gap:0;align-items:start}
+.gw-quote{grid-column:1/-1;margin:1.5em 0 0;padding:0 0 0 18px;border-left:1px solid #b8863b;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(19px,1.55vw,23px);line-height:1.3;letter-spacing:.004em;color:#F3EFE6;max-width:34ch;text-wrap:balance}
+.gw-quote .gw-quote-tr{display:none}
+html[lang="tr"] .gw-quote .gw-quote-en{display:none}
+html[lang="tr"] .gw-quote .gw-quote-tr{display:inline}
+@media(max-width:640px){.gw-links{grid-column:1/-1;grid-template-columns:1fr;row-gap:14px}.gw-quote{margin-top:calc(1.5em - 14px)}}
+.gw-quote a{color:inherit;text-decoration:none;background:none!important;display:inline}
+.gw-quote .gw-arrow{display:inline-block;margin-left:.45em;color:#f2c27b;font-style:normal;font-family:Inter,system-ui,sans-serif;font-weight:300;transition:transform .25s ease}
+.gw-quote a:hover,.gw-quote a:focus-visible{color:#FFE4A0}
+.gw-quote a:hover .gw-arrow,.gw-quote a:focus-visible .gw-arrow{transform:translateX(6px)}
+.gw-quote a:focus-visible{outline:2px solid #f2c27b;outline-offset:4px}

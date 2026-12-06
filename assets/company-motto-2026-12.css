@@ -1,0 +1,15 @@
+/* Keep the overview label compact. */
+body[data-gn-site="portal"] #gn-company-overview > summary {gap:clamp(10px,2.1vw,30px);}
+body[data-gn-site="portal"] #gn-company-overview > summary > [data-owner="introToggle"] {
+ flex:0 1 auto;gap:clamp(8px,1vw,16px);font:500 clamp(13px,1.05vw,16px)/1.28 Inter,system-ui,sans-serif!important;
+ font-style:normal!important;letter-spacing:.01em;white-space:normal;text-wrap:balance;
+}
+body[data-gn-site="portal"] #gn-company-overview > summary > [data-owner="introToggle"]::before{width:clamp(14px,1.8vw,28px);}
+body[data-gn-site="portal"] #gn-contact .gw-quote > a[href*="#start"]{font-size:clamp(14px,1.03vw,16px);line-height:1.42;}
+@media(max-width:620px){
+ body[data-gn-site="portal"] #gn-company-overview > summary{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:4px;padding-block:13px;
+ }
+ body[data-gn-site="portal"] #gn-company-overview > summary > [data-owner="introToggle"]{grid-column:1;grid-row:1;}
+ body[data-gn-site="portal"] #gn-company-overview > summary::after{grid-column:2;grid-row:1;}
+}

@@ -1,0 +1,47 @@
+.gn-decision-panel .gn-dp-loc{display:none}
+html:not(:lang(tr)):not(:lang(az)):not(:lang(de)):not(:lang(it)):not(:lang(fr)):not(:lang(es)):not(:lang(ru)):not(:lang(ar)):not(:lang(zh)) .gn-decision-panel .gn-dp-en,
+html:lang(tr) .gn-decision-panel .gn-dp-tr,
+html:lang(az) .gn-decision-panel .gn-dp-az,
+html:lang(de) .gn-decision-panel .gn-dp-de,
+html:lang(it) .gn-decision-panel .gn-dp-it,
+html:lang(fr) .gn-decision-panel .gn-dp-fr,
+html:lang(es) .gn-decision-panel .gn-dp-es,
+html:lang(ru) .gn-decision-panel .gn-dp-ru,
+html:lang(ar) .gn-decision-panel .gn-dp-ar,
+html:lang(zh) .gn-decision-panel .gn-dp-zh{display:inline}
+body[data-gn-site="portal"] #gn-company-overview.gn-decision-panel{background:#fafaf8;color:#10233e}
+body[data-gn-site="portal"] #gn-company-overview.gn-decision-panel>summary{
+ min-height:58px;height:auto;padding-block:0;display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;
+ font:550 15px/1.38 Inter,system-ui,sans-serif;letter-spacing:.01em;color:#10233e
+}
+#gn-company-overview.gn-decision-panel>summary:focus-visible,
+#gn-company-overview.gn-decision-panel .gn-dp-action:focus-visible{outline:2px solid #254f85;outline-offset:3px}
+.gn-decision-panel>summary .gn-dp-toggle::before{display:none}
+.gn-decision-panel .gn-dp-inner{
+ box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);
+ gap:clamp(32px,5vw,76px);max-width:1280px;min-height:430px;align-items:center;
+ margin-inline:auto;padding:36px clamp(24px,4.2vw,64px) 40px;border-top:1px solid #dae0e4;
+}
+.gn-decision-panel .gn-dp-copy,.gn-decision-panel .gn-dp-proof{min-width:0}
+.gn-decision-panel .gn-dp-kicker{margin:0 0 16px;font:650 11px/1.45 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#755521}
+.gn-decision-panel .gn-dp-copy h1{margin:0;max-width:17ch;font:400 clamp(36px,3.35vw,48px)/1.08 Newsreader,Georgia,serif;letter-spacing:-.034em;text-wrap:balance;color:#10233e}
+.gn-decision-panel .gn-dp-explainer{margin:16px 0 18px;max-width:42ch;font:400 16px/1.58 Inter,system-ui,sans-serif;color:#43505e}
+.gn-decision-panel .gn-dp-action{display:inline-flex;gap:10px;min-height:44px;align-items:center;color:#10233e;font:650 14px/1.35 Inter,system-ui,sans-serif;text-decoration:underline;text-underline-offset:.27em}
+.gn-decision-panel .gn-dp-arrow{font-weight:400;text-decoration:none}
+.gn-decision-panel .gn-dp-art{display:block;max-width:100%;width:100%;height:clamp(100px,12vw,170px);object-fit:contain;mix-blend-mode:multiply;margin-block:0 12px}
+.gn-decision-panel .gn-dp-facts{margin:0}
+.gn-decision-panel .gn-dp-fact{display:grid;grid-template-columns:minmax(108px,.31fr) minmax(0,1fr);gap:14px;padding-block:9px;align-items:baseline}
+.gn-decision-panel .gn-dp-fact:first-child{border-top:1px solid #dae0e4}
+.gn-decision-panel .gn-dp-fact dt{margin:0;color:#755521;font:650 12px/1.45 Inter,system-ui,sans-serif}
+.gn-decision-panel .gn-dp-fact dd{margin:0;color:#344252;font:400 14px/1.46 Inter,system-ui,sans-serif}
+html:is(:lang(ar),:lang(zh)) .gn-decision-panel .gn-dp-copy h1{font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.26}
+html:lang(ar) .gn-decision-panel .gn-dp-inner{direction:rtl}
+@media(max-width:750px){
+ body[data-gn-site="portal"] #gn-company-overview.gn-decision-panel>summary{min-height:54px}
+ .gn-decision-panel .gn-dp-inner{grid-template-columns:minmax(0,1fr);min-height:0;gap:12px;padding:25px 20px 24px}
+ .gn-decision-panel .gn-dp-kicker{margin-bottom:11px}
+ .gn-decision-panel .gn-dp-copy h1{font-size:clamp(31px,8.9vw,39px)}
+ .gn-decision-panel .gn-dp-explainer{margin:12px 0 9px}
+ .gn-decision-panel .gn-dp-art{height:clamp(84px,25vw,126px);margin-bottom:9px}
+ .gn-decision-panel .gn-dp-fact{grid-template-columns:minmax(74px,.29fr) minmax(0,1fr);gap:10px}
+}
